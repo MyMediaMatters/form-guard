@@ -46,7 +46,7 @@
     }
   },
   "devDependencies": {
-    "@types/node": "22.10.2",
+    "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "esbuild": "0.28.2",
     "react": "19.3.1",
